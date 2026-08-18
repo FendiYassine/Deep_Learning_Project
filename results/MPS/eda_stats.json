@@ -1,0 +1,13 @@
+{
+  "n_train_total": 10003,
+  "n_test": 3080,
+  "n_classes": 77,
+  "cls_min": 35,
+  "cls_max": 187,
+  "cls_ratio": 5.3,
+  "tok_p50": 13,
+  "tok_p95": 37,
+  "tok_p99": 53,
+  "trunc_pct": 1.47,
+  "duplicates": 0
+}

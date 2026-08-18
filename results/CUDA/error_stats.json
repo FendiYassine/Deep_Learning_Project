@@ -1,0 +1,9 @@
+{
+  "best_strategy": "top2",
+  "n_errors": 237,
+  "n_test": 3080,
+  "n_perfect_intents": 4,
+  "worst_intent": "balance_not_updated_after_bank_transfer",
+  "worst_intent_f1": 0.805,
+  "top8_pair_errors": 34
+}

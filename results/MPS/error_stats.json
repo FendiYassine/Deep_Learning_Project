@@ -1,0 +1,9 @@
+{
+  "best_strategy": "full",
+  "n_errors": 243,
+  "n_test": 3080,
+  "n_perfect_intents": 5,
+  "worst_intent": "topping_up_by_card",
+  "worst_intent_f1": 0.744,
+  "top8_pair_errors": 37
+}

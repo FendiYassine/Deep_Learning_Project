@@ -1,0 +1,20 @@
+# Deep Learning course project - BANKING77 transfer-learning study
+# Python 3.13 (3.10+ works). Install with:  pip install -r requirements.txt
+#
+# torch is listed without a CUDA suffix so it resolves to the right build on any platform:
+# CPU wheels on Windows/Linux without a GPU, MPS on Apple Silicon. For a CUDA build see
+# https://pytorch.org/get-started/locally/ -- the notebook detects whatever is available.
+
+torch==2.13.0
+transformers==5.14.1
+datasets==5.0.1
+tokenizers==0.22.2
+scikit-learn==1.9.0
+pandas==3.0.5
+numpy==2.5.1
+matplotlib==3.11.1
+pyarrow==25.0.0
+
+# to open and re-run the notebook
+notebook==7.6.1
+ipykernel==7.3.0
