@@ -7,13 +7,16 @@ NVIDIA GPU / CUDA).
 Aziz Khalsi, Yassine Fendi, Isslemou Maouloud
 DSTI, Applied MSc in Data Science & AI, Deep Learning with Python (2026)
 
+**Repository:** https://github.com/FendiYassine/Deep_Learning_Project
+
 ---
 
 ## Contents
 
 | file | what it is |
 |---|---|
-| `report.pdf` | the technical project summary, read this first — covers both runs |
+| `Deep_learning.pdf` | the technical project summary, read this first — covers both runs |
+| `report_merged.tex` | LaTeX source of the summary above |
 | `notebook_CUDA.ipynb` | full pipeline (EDA, preprocessing, training, evaluation, error analysis) as run on an NVIDIA GPU. Outputs are saved, so it reads without re-running |
 | `notebook_MPS.ipynb` | the same pipeline, unmodified, as run on an Apple M2 (MPS) |
 | `requirements.txt` | pinned dependencies (both notebooks) |
